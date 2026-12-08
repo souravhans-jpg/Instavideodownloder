@@ -1,0 +1,6 @@
+{
+  "name": "KlipKeep — Instagram Media Downloader",
+  "description": "Fast, clean web tool to inspect and save public or authorized Instagram Reels, Videos, Photos, Stories, Carousels, IGTV, and Profile Pictures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
